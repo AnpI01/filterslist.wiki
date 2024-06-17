@@ -1,4 +1,4 @@
-# zoutletsview.com
+# Zoutletsview.com
 
 The code uploaded has been created for [zoutletsview.com](https://zoutletsview.com/) website. The aim of the website is to help small businesses sell more of their products. You can know more about the aim of the project [about zoutletsview.com](https://zoutletsview.com/company/aboutus)
 
