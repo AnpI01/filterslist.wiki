@@ -6,10 +6,10 @@ Application has been deployed to Google cloud and running and application has se
 
 # Functionalities
 + Categorization
-+ Easy navigation
-+ View items by category and sub category
-+ Registration requests
-+ Contact message
++ Easy navigation - links to pages exist everywhere.
++ View items by category and sub category with partial page loading
++ Registration requests for adding stores
++ Contact us and send messages
 
 # Technology
 - Java
